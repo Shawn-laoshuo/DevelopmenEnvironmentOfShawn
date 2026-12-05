@@ -1,0 +1,9 @@
+# 凭据和本地运行数据
+.env
+.env.*
+*.key
+*.pem
+*.log
+.DS_Store
+__pycache__/
+*.pyc
